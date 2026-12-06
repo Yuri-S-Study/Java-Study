@@ -1,0 +1,23 @@
+やったこと
+progateでObjectクラスと契約を学習。
+
+詳細
+objectクラスはすべてのクラスが継承しているクラス。
+例えば、
+toString()	オブジェクトの情報を文字列として返す
+getClass()	オブジェクトがどのクラスから作られたかを取得する
+equals()	2つのオブジェクトが等しいかを比較する
+
+Person person = new Person();
+
+System.out.println(person.toString());
+System.out.println(person.getClass());
+System.out.println(person.equals(person));
+
+toString() → 文字列を返す
+getClass() → Class型の情報を返す
+equals() → boolean型（true / false）を返す
+
+それらはそのまま使うと使いずらいのでオーバーライドする。
+とくにequals()はそのままだと同じ入れ物かどうかしてみていない。
+オブジェクトの中に入っているデータではなく、比較している2つの変数が同じオブジェクトを指しているかどうかを判定しているという意味。
