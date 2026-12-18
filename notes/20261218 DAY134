@@ -1,0 +1,7 @@
+やったこと
+progateで日付、ファイル、Optionalを学習。
+
+詳細
+特に日付を復習。LocaDate.ofに年月日を渡す。
+部分部分受け取りたいときはgetYear,getMonthValue,grt DayOfMonthで分けられる。
+また日付の書式も変更可能。
