@@ -1,0 +1,22 @@
+やったこと
+progateで日付、ファイル、Optionalを学習。
+
+詳細
+① 日付（Date・LocalDate・LocalDateTime）
+Javaでは、日付や時刻を扱うために専用のクラスが用意されている。現在では、主にjava.timeパッケージに含まれるクラスを使用する。
+例えば、LocalDateは年月日、LocalTimeは時分秒、LocalDateTimeは年月日と時刻の両方を扱う。
+日付を取得する場合はnow()、特定の日付を指定する場合はof()を使用する。また、日付の加算にはplusDays()やplusMonths()、減算にはminusDays()などを使用する。
+日付同士の比較にはisBefore()やisAfter()、同じ日付かどうかの確認にはisEqual()を使用できる。
+② ファイル（File・Files・Path）
+Javaでは、ファイルやフォルダを扱うための機能が用意されている。ファイルの場所を表すためにPathクラスを使用し、実際のファイル操作にはFilesクラスのメソッドを利用する。
+例えば、Files.exists()でファイルの存在確認、Files.createFile()でファイルの作成、Files.delete()で削除、Files.copy()でコピー、Files.move()で移動ができる。
+また、ファイルへの文字の書き込みにはFiles.writeString()、読み込みにはFiles.readString()などを使用する。
+ファイル操作では、指定したファイルが存在しない場合やアクセス権限がない場合などに例外が発生する可能性があるため、例外処理が重要になる。
+特に、ファイル操作で発生する可能性があるIOExceptionへの対応を覚えておく必要がある。
+③ Optional（オプショナル）
+Optionalは、値が存在する場合と存在しない場合の両方を安全に扱うためのクラスである。通常、変数にnullが入っている状態でメソッドを呼び出すと、NullPointerExceptionが発生する可能性がある。
+Optionalを利用すると、値が存在するかどうかを明示的に確認しながら処理できる。
+値を持つOptionalはOptional.of()、nullの可能性がある値にはOptional.ofNullable()、値が存在しないOptionalにはOptional.empty()を使用する。
+値が存在するかどうかはisPresent()で確認でき、存在する場合に処理を実行するにはifPresent()を利用する。
+また、値が存在しない場合に代わりの値を設定するにはorElse()、値がない場合に処理を実行して値を取得するにはorElseGet()を使用する。
+Optionalは、nullによるエラーを防ぎ、値が存在しない可能性を意識したプログラムを書くための仕組みである。
